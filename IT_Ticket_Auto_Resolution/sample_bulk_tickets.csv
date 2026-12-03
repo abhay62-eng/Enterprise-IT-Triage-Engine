@@ -1,0 +1,31 @@
+ticket_id,description,has_screenshot,priority
+TKT-20243452,Laptop screen is flickering Laptop has lines,0,Low
+TKT-20241649,printer asking printer for authentication every time Location: Floor 3,0,Low
+TKT-20242957,WiFi keeps disconnecting every few minutes,0,High
+TKT-20241805,Locked out of all systems this morning,0,Medium
+TKT-20242771,VPN connected but cannot reach intranet sites urgent!!!,0,Medium
+TKT-20241804,Cannot access mailbox on mobile phone,0,Low
+TKT-20242599,Add me to the sales distribution list,0,Medium
+TKT-20244363,Webcam not detected after windows update User: John,0,Medium
+TKT-20240159,Password reset required for shared account ?cWT urgent!!!,0,High
+TKT-20240125,getting account locded message repeatedly,0,High
+TKT-20243726,Excel crashes when opening large files,0,Low
+TKT-20243287,Please account unlock domain account thx,0,Critical
+TKT-20241192,Cannot access mailbox on mobile phone,0,High
+TKT-20240905,Ethernet not detecting cable User: Alex,0,Medium
+TKT-20241060,VPN connected but cannot reach intranet sites,0,High
+TKT-20240785,VPN client keeps asking for credentials,0,High
+TKT-20240493,VPN connected but cannot reach intranet sites,0,Medium
+TKT-20240549,"Cannot send emails, getting NDR",0,Low
+TKT-20244437,,1,High
+TKT-20242805,SAP GUI keeps crashing on launch Affecting multiple users in team.,0,Medium
+TKT-20240444,VPN disconnects randomly after 10 minutes,0,Medium
+TKT-20244392,Cannot access internal resources while on VPN,0,Medium
+TKT-20240067,Cannot print to the office printer,0,High
+TKT-20241896,refer to the screen shot,1,Low
+TKT-20243814,Require admin rights on my laptop temporarily,0,Medium
+TKT-20241380,VPN disconnects randomly after 10 minutes,0,Medium
+TKT-20241022,Hard disk making strange noise,0,High
+TKT-20243620,My account is locked and I cannot login,0,Low
+TKT-20241132,MFA not working with VPN login,0,High
+TKT-20241388,outlook freezing and crashing freezing,0,Low
